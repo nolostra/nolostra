@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+<title id="t">Saish Dabholkar, AI and Full Stack Engineer</title><desc id="d">Banner: Saish Dabholkar, AI and Full Stack Engineer in Goa, India, open to remote work.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes flow{to{stroke-dashoffset:-48}}
+.dot{animation:pulse 2s ease-in-out infinite}
+.flow{stroke-dasharray:6 10;animation:flow 1.6s linear infinite}
+@media (prefers-reduced-motion:reduce){.dot,.flow{animation:none}}
+</style>
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#223049"/></pattern></defs>
+<rect width="1200" height="340" rx="18" fill="#0A101C"/><rect width="1200" height="340" rx="18" fill="url(#g)" opacity=".7"/>
+<rect x=".5" y=".5" width="1199" height="339" rx="18" fill="none" stroke="#223049"/>
+<circle class="dot" cx="64" cy="66" r="5" fill="#4FD1A1"/>
+<text x="80" y="70" class="m" font-size="14" fill="#93A0B5">available for remote  ·  Goa, India</text>
+<text x="60" y="150" font-size="68" font-weight="800" fill="#E8EDF5">Saish Dabholkar</text>
+<text x="60" y="206" font-size="34" font-weight="700" fill="#F5B65C">AI<tspan fill="#93A0B5" font-weight="400"> + </tspan><tspan fill="#8AA0FF">Full Stack</tspan><tspan fill="#E8EDF5"> Engineer</tspan></text>
+<text x="60" y="252" font-size="19" fill="#93A0B5">I ship the product, and the intelligence inside it.</text>
+<text x="60" y="298" class="m" font-size="13" fill="#93A0B5">Algoworks  ·  React  ·  Next.js  ·  Node  ·  Go  ·  LLMs</text>
+<line x1="792" y1="210" x2="1078" y2="210" stroke="#223049" stroke-width="2"/>
+<line class="flow" x1="792" y1="210" x2="1078" y2="210" stroke="#8AA0FF" stroke-width="2"/>
+<circle cx="770" cy="210" r="22" fill="#121B2B" stroke="#8AA0FF" stroke-width="2"/><text x="770" y="215" text-anchor="middle" font-size="11" class="m" fill="#8AA0FF">Client</text><circle cx="880" cy="210" r="22" fill="#121B2B" stroke="#8AA0FF" stroke-width="2"/><text x="880" y="215" text-anchor="middle" font-size="11" class="m" fill="#8AA0FF">API</text><circle cx="990" cy="210" r="22" fill="#121B2B" stroke="#F5B65C" stroke-width="2"/><text x="990" y="215" text-anchor="middle" font-size="11" class="m" fill="#F5B65C">Model</text><circle cx="1100" cy="210" r="22" fill="#121B2B" stroke="#8AA0FF" stroke-width="2"/><text x="1100" y="215" text-anchor="middle" font-size="11" class="m" fill="#8AA0FF">Store</text>
+<text x="935" y="120" text-anchor="middle" class="m" font-size="12" fill="#93A0B5">one request, the whole stack</text>
+<text x="935" y="270" text-anchor="middle" class="m" font-size="12" fill="#93A0B5">interface  →  API  →  model  →  database</text></svg>

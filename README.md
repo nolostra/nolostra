@@ -1,90 +1,58 @@
-<!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B+I'm+Saiesh+Dabholkar;Full-Stack+Engineer;AI+Systems+Builder;Backend+Specialist;Building+Scalable+Intelligent+Systems" />
+  <img src="readme/banner.svg" alt="Saish Dabholkar, AI and Full Stack Engineer in Goa, India. I ship the product, and the intelligence inside it." width="100%">
 </p>
 
-<h3 align="center">Full-Stack Engineer • AI Systems Builder • Backend Specialist</h3>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nolostra&label=Profile%20Views&color=0e75b6&style=flat" />
+  <a href="https://nolostra.github.io/nolostra/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nolostra/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://x.com/NOLOSTRA01"><b>X</b></a>
 </p>
 
----
-
-## 🚀 About Me
-
-- 💻 4+ years building production-grade web applications  
-- 🤖 Building LLM-powered trading systems  
-- 🧠 Focused on AI agents & scalable backend architecture  
-- 📈 Performance-driven & automation-first mindset  
-- 🌍 Based in India  
-
----
-
-## 🛠️ Tech Stack
-
-### Backend  
-Node.js • Express • MongoDB • PostgreSQL • Redis • REST APIs • Authentication • System Design  
-
-### Frontend  
-React.js • Next.js • TypeScript • JavaScript • TailwindCSS  
-
-### AI / ML  
-LangChain • LLM Integrations • Vector Databases • Prompt Engineering • Trading Backtesting  
-
-### DevOps & Infra  
-AWS • Docker • Nginx • CI/CD • Linux  
-
----
-
-## 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nolostra&show_icons=true&theme=radical" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nolostra&layout=compact&theme=radical" height="165"/>
+  Full stack developer and AI engineer with 4+ years of experience, currently at <b>Algoworks</b>, working with the client ACD (AIA Contract Documents). Open to remote work.
 </p>
 
----
-
-## 🔥 Streak Stats
-
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nolostra&theme=radical" />
+  <img src="readme/metrics.svg" alt="4+ years shipping. 30 percent faster API responses. Latency from 200 to 120 milliseconds. 50 percent shorter deploy time." width="100%">
 </p>
 
----
-
-## 📈 Activity Graph
+## How one AI feature crosses the stack
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nolostra&theme=tokyo-night&hide_border=true" />
+  <img src="readme/trace.svg" alt="Animated request trace: client, API, cache, model call and database. Illustrative numbers." width="100%">
 </p>
 
----
+## Two disciplines, one delivery
 
-## 🔥 Current Focus
+<table>
+  <tr>
+    <td width="50%"><img src="readme/stack-ai.svg" alt="AI engineering: LLM integrations, LangChain, prompt engineering, vector databases, scoring and ranking, agents." width="100%"></td>
+    <td width="50%"><img src="readme/stack-fs.svg" alt="Full stack: React, Next.js, React Native, TypeScript, Node.js, NestJS, Go, PostgreSQL, Redis, Kafka, AWS, Docker." width="100%"></td>
+  </tr>
+</table>
 
-- 📊 AI-powered swing trading systems (NSE/BSE)  
-- 🤖 Agent-based automation workflows  
-- ⚙️ Backend systems that scale under load  
-- 🧩 SaaS-ready production architecture  
+## Live work
 
----
+<table>
+  <tr>
+    <td width="50%"><a href="https://beaverbids.ca/"><img src="readme/work-beaverbids.svg" alt="BeaverBids: AI bid matching for Canadian government tenders, scored out of 100." width="100%"></a></td>
+    <td width="50%"><a href="https://cheyni.io/"><img src="readme/work-cheyni.svg" alt="CHEYNI: festival-first streaming and submissions for independent cinema." width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://adigangesha.com/"><img src="readme/work-adigangesha.svg" alt="Adi Gangesha: yoga teacher trainings, retreats and live online courses." width="100%"></a></td>
+    <td width="50%"><a href="https://nandakumaran.com/"><img src="readme/work-nandakumaran.svg" alt="Nandakumaran: speaker site on education, health and development." width="100%"></a></td>
+  </tr>
+</table>
 
-## 🧠 Engineering 
+## Experience
 
-"Write code that scales. Design systems that survive. Automate what others repeat."
+| When | Where | What |
+| --- | --- | --- |
+| Mar 2026 – now | **Algoworks** | Full Stack Developer for ACD (AIA Contract Documents), improving product documentation |
+| Feb 2025 – Feb 2026 | **Trajector** | Full Stack Developer on scalable web apps and AI-powered products |
+| Feb 2024 – Feb 2025 | **Valari Solutions** | API response times down 30%, deploy time down 50%, 1,500+ automated emails a month |
+| Sep 2022 – Feb 2024 | **Spintly** | React Native apps, Node.js to Go migration (200 ms to 120 ms), Flutter and React Native SDKs |
 
----
+## Get in touch
 
-## 📫 Connect
-
-Email: saish.dabholkar.tech@gmail.com  
-LinkedIn: https://www.linkedin.com/in/nolostra/  
-Portfolio: https://github.com/nolostra  
-
----
-
-<p align="center">
-⚡ Build systems that think. Engineer leverage.
-</p>
+The quickest way is the contact form on my [portfolio](https://nolostra.github.io/nolostra/#contact), or message me on [LinkedIn](https://www.linkedin.com/in/nolostra/).

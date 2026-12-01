@@ -13,6 +13,7 @@ interface LiveApp {
   description: string
   tags: string[]
   url: string
+  embeddable?: boolean // false when the site sends X-Frame-Options: DENY
 }
 
 export default function Catalog() {
@@ -147,14 +148,32 @@ export default function Catalog() {
 
                     <div className="bg-surface p-3 sm:p-4">
                       <div className="overflow-hidden rounded-2xl border border-border bg-white">
-                        <iframe
-                          src={app.url}
-                          title={`${app.title} preview`}
-                          className="h-[340px] sm:h-[420px] lg:h-[500px] w-full bg-white"
-                          loading="lazy"
-                          sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"
-                          referrerPolicy="strict-origin-when-cross-origin"
-                        />
+                        {app.embeddable === false ? (
+                          <div className="flex h-[340px] sm:h-[420px] lg:h-[500px] w-full flex-col items-center justify-center gap-4 bg-surface px-6 text-center">
+                            <p className="text-lg font-semibold text-text">{app.title}</p>
+                            <p className="max-w-md text-sm text-text-secondary">
+                              This site doesn&apos;t allow embedded previews.
+                            </p>
+                            <a
+                              href={app.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2 text-sm font-medium text-white hover:opacity-90 transition-opacity duration-200"
+                            >
+                              <span>Visit {app.url.replace(/^https?:\/\/(www\.)?|\/$/g, '')}</span>
+                              <ExternalLink className="w-4 h-4" />
+                            </a>
+                          </div>
+                        ) : (
+                          <iframe
+                            src={app.url}
+                            title={`${app.title} preview`}
+                            className="h-[340px] sm:h-[420px] lg:h-[500px] w-full bg-white"
+                            loading="lazy"
+                            sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"
+                            referrerPolicy="strict-origin-when-cross-origin"
+                          />
+                        )}
                       </div>
 
                       <div className="mt-4 sm:mt-5 flex flex-col gap-3 sm:gap-4">

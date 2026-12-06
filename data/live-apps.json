@@ -1,14 +1,13 @@
 [
   {
-    "title": "BeaverBids",
-    "description": "AI bid matching for Canadian government tenders. It reads the tender portals twice a day and emails businesses the contracts that fit, each scored out of 100 with the reasons.",
+    "title": "BidStory",
+    "description": "Canadian government tenders matched to your business. It reads public tender portals, most of them twice a day, and emails the open tenders worth your time, each scored out of 100 with the reasons.",
     "tags": [
-      "AI Matching",
       "Government Tenders",
+      "Bid Matching",
       "Email Alerts"
     ],
-    "url": "https://beaverbids.ca/",
-    "embeddable": false
+    "url": "https://bidstory.app/"
   },
   {
     "title": "CHEYNI",

@@ -35,7 +35,7 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="https://beaverbids.ca/"><img src="readme/work-beaverbids.svg" alt="BeaverBids: AI bid matching for Canadian government tenders, scored out of 100." width="100%"></a></td>
+    <td width="50%"><a href="https://bidstory.app/"><img src="readme/work-bidstory.svg" alt="BidStory: Canadian government tenders matched to your business, scored out of 100." width="100%"></a></td>
     <td width="50%"><a href="https://cheyni.io/"><img src="readme/work-cheyni.svg" alt="CHEYNI: festival-first streaming and submissions for independent cinema." width="100%"></a></td>
   </tr>
   <tr>

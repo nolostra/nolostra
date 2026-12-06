@@ -1,6 +1,9 @@
 # Saish Dabholkar
 
-> Saish Dabholkar is a Full Stack Developer based in Goa, India, with 4+ years of experience building scalable web and mobile applications, backend systems and AI-powered products. Open to remote work.
+> Saish Dabholkar is a Full Stack Developer based in Gurgaon, India, with 4+ years of experience building scalable web and mobile applications, backend systems and AI-powered products. Open to remote work.
+
+## Founder
+- BidStory (https://bidstory.app/): AI tender and RFP matching for Canadian government contracts. Founded by Saish Dabholkar, serving 10 clients.
 
 ## Current role
 - Full Stack Developer at Algoworks (Mar 2026 – Present), working with the client ACD (AIA Contract Documents) on enhancing documentation.
@@ -14,6 +17,7 @@
 React, Next.js, React Native, TypeScript, Node.js, NestJS, Go, PostgreSQL, Redis, Kafka, AWS Lambda, Docker
 
 ## Live work
+- BidStory: https://bidstory.app/ – AI tender and RFP matching, 10 clients
 - CHEYNI: https://cheyni.io/ – festival-first streaming and submissions platform
 - Adi Gangesha: https://adigangesha.com/ – yoga teacher training and retreats website
 - Nandakumaran: https://nandakumaran.com/ – speaker and social leader website

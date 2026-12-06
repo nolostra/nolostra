@@ -34,7 +34,7 @@ export default function About() {
               I build systems that scale.
             </p>
             <p>
-              Based in Goa, India, and open to remote opportunities.
+              Based in Gurgaon, India. Founder of BidStory, and open to remote opportunities.
             </p>
           </div>
         </ScrollReveal>

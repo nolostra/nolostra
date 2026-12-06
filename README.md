@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="readme/banner.svg" alt="Saish Dabholkar, AI and Full Stack Engineer in Goa, India. I ship the product, and the intelligence inside it." width="100%">
+  <img src="readme/banner.svg" alt="Saish Dabholkar, AI and Full Stack Engineer in Gurgaon, India. I ship the product, and the intelligence inside it." width="100%">
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  Full stack developer and AI engineer with 4+ years of experience, currently at <b>Algoworks</b>, working with the client ACD (AIA Contract Documents). Open to remote work.
+  Full stack developer and AI engineer with 4+ years of experience, currently at <b>Algoworks</b>, working with the client ACD (AIA Contract Documents). Founder of <b>BidStory</b>, an AI tender and RFP matching platform with 10 clients. Open to remote work.
 </p>
 
 <p align="center">
@@ -48,6 +48,7 @@
 
 | When | Where | What |
 | --- | --- | --- |
+| Ongoing | **BidStory** (founder) | AI tender and RFP matching for Canadian government contracts, serving 10 clients |
 | Mar 2026 – now | **Algoworks** | Full Stack Developer for ACD (AIA Contract Documents), improving product documentation |
 | Feb 2025 – Feb 2026 | **Trajector** | Full Stack Developer on scalable web apps and AI-powered products |
 | Feb 2024 – Feb 2025 | **Valari Solutions** | API response times down 30%, deploy time down 50%, 1,500+ automated emails a month |

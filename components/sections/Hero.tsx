@@ -29,7 +29,7 @@ export default function Hero() {
           </h1>
           
           <p className="text-sm sm:text-xs md:text-sm lg:text-xl xl:text-2xl text-text-secondary max-w-2xl mx-auto leading-relaxed pt-2 sm:pt-0">
-            Full Stack Developer in Goa, India, crafting scalable systems with clean architecture and real-world impact. Currently at Algoworks.
+            Full Stack Developer in Gurgaon, India, crafting scalable systems with clean architecture and real-world impact. Currently at Algoworks.
           </p>
 
           <div className="flex flex-row gap-1.5 sm:gap-2 lg:gap-3 justify-center items-center pt-4 sm:pt-2 lg:pt-3 w-full max-w-xs sm:max-w-none mx-auto">
